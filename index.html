@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FotoStudio Iggy — Profesionalna Fotografija</title>
+  <meta name="description" content="FotoStudio Iggy — portreti, venčanja, porodične i komercijalne fotografije.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigacija -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#pocetna" class="logo">
+        <img src="images/logo.png" alt="FotoStudio Iggy">
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Meni">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#pocetna">Početna</a></li>
+        <li><a href="#o-nama">O nama</a></li>
+        <li><a href="#galerija">Galerija</a></li>
+        <li><a href="#usluge">Usluge</a></li>
+        <li><a href="upload.html">Pošalji slike</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="pocetna">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <img src="images/logo.png" alt="FotoStudio Iggy" class="hero-logo">
+      <p class="hero-subtitle">Profesionalna fotografija</p>
+      <p class="hero-tagline">Uhvatimo trenutke koji traju zauvek</p>
+      <a href="#kontakt" class="btn">Zakažite sesiju</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Skrolujte</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- O nama -->
+  <section class="about section" id="o-nama">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="images/studio.jpg" alt="FotoStudio Iggy">
+        <div class="about-image-accent"></div>
+        <div class="about-image-accent about-image-accent--2"></div>
+        <div class="about-image-accent about-image-accent--3"></div>
+        <div class="about-image-accent about-image-accent--4"></div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">O nama</p>
+        <h2>Svaki trenutak zaslužuje da bude sačuvan</h2>
+        <p>
+          U FotoStudio Iggy verujemo da fotografija nije samo slika – ona je priča, emocija i uspomena koja traje ceo život. Kroz godine iskustva u fotografisanju venčanja, rođendana, proslava, portreta i komercijalnih projekata, svakom klijentu pristupamo sa pažnjom, kreativnošću i posvećenošću svakom detalju.
+        </p>
+        <p>
+          Naša misija je da zabeležimo vaše najlepše trenutke na autentičan i bezvremenski način. Bilo da slavite venčanje, rođendan, punoletstvo, krštenje, porodičnu proslavu ili vam je potreban profesionalni portret ili fotografije za posao, potrudićemo se da svaka fotografija prenese emociju i ispriča vašu priču.
+        </p>
+        <p>
+          Vaši trenuci prolaze, ali uspomene koje zajedno stvaramo ostaju zauvek. 📸✨
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Godina iskustva</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Zadovoljnih klijenata</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">1000+</span>
+            <span class="stat-label">Sesija</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerija -->
+  <section class="gallery section" id="galerija">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Portfolio</p>
+        <h2>Galerija radova</h2>
+      </div>
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">Sve</button>
+        <button class="filter-btn" data-filter="portret">Portreti</button>
+        <button class="filter-btn" data-filter="vencanje">Venčanja</button>
+        <button class="filter-btn" data-filter="porodica">Porodica</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="portret">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e70?w=500&q=80" alt="Portret">
+          <div class="gallery-overlay"><span>Portret</span></div>
+        </div>
+        <div class="gallery-item" data-category="vencanje">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500&q=80" alt="Venčanje">
+          <div class="gallery-overlay"><span>Venčanje</span></div>
+        </div>
+        <div class="gallery-item" data-category="porodica">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=500&q=80" alt="Porodica">
+          <div class="gallery-overlay"><span>Porodica</span></div>
+        </div>
+        <div class="gallery-item" data-category="portret">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" alt="Portret">
+          <div class="gallery-overlay"><span>Portret</span></div>
+        </div>
+        <div class="gallery-item" data-category="vencanje">
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=500&q=80" alt="Venčanje">
+          <div class="gallery-overlay"><span>Venčanje</span></div>
+        </div>
+        <div class="gallery-item" data-category="porodica">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=500&q=80" alt="Porodica">
+          <div class="gallery-overlay"><span>Porodica</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usluge -->
+  <section class="services section" id="usluge">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <p class="section-label">Usluge</p>
+        <h2>Šta nudimo</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">📷</div>
+          <h3>Portretna sesija</h3>
+          <p>Profesionalni portreti na lokaciji po vašem izboru.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💍</div>
+          <h3>Svadba - vencanje</h3>
+          <p>Kompletna fotografija vašeg najlepšeg dana — od priprema do proslave.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎉</div>
+          <h3>18. Rodjendan</h3>
+          <p>Specijalna fotografija za vaš punoletstvo i veliku proslavu.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">👶</div>
+          <h3>1. Rodjendan</h3>
+          <p>Čuvanje najlepših trenutaka prvog rođendana vašeg deteta.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">👨‍👩‍👧‍👦</div>
+          <h3>Porodične fotografije</h3>
+          <p>Topli i prirodni kadrovi koji prikazuju ljubav vaše porodice.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏢</div>
+          <h3>Komercijalna fotografija</h3>
+          <p>Proizvodi, brending i poslovni portreti za vašu kompaniju.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section class="contact section" id="kontakt">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-label">Kontakt</p>
+        <h2>Zakažite termin</h2>
+        <p>Javite nam se i zajedno ćemo isplanirati vašu savršenu foto sesiju.</p>
+        <ul class="contact-details">
+          <li>
+            <strong>Adresa</strong>
+            <span>Dragoševa 16/5</span>
+          </li>
+          <li>
+            <strong>Telefon</strong>
+            <span>+381 0607211019</span>
+          </li>
+          <li>
+            <strong>Email</strong>
+            <span>fotostudioiggy010@gmail.com</span>
+          </li>
+          <li>
+            <strong>Radno vreme</strong>
+            <span>Pon – Pet: 09:00 – 20:00<br>Subota: 09:00 – 15:00<br>Nedelja: neradan dan</span>
+          </li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Ime i prezime</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="service">Usluga</label>
+          <select id="service" name="service">
+            <option value="">Izaberite uslugu</option>
+            <option value="portret">Portretna sesija</option>
+            <option value="svadba">Svadba - vencanje</option>
+            <option value="rodjendan18">18. Rodjendan</option>
+            <option value="rodjendan1">1. Rodjendan</option>
+            <option value="porodica">Porodične fotografije</option>
+            <option value="komercijalno">Komercijalna fotografija</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Poruka</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--full">Pošaljite upit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#pocetna" class="logo logo--footer">
+        <img src="images/logo.png" alt="FotoStudio Iggy">
+      </a>
+      <p class="footer-copy">&copy; 2026 FotoStudio Iggy. Sva prava zadržana.</p>
+      <div class="footer-social">
+        <a href="preuzimanje.html">Klijentska zona</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

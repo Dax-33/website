@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preuzimanje fotografija — FotoStudio Iggy</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/downloads.css">
+</head>
+<body class="downloads-page">
+
+  <header class="header scrolled" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="FotoStudio Iggy">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="upload.html">Pošalji slike</a></li>
+        <li><a href="preuzimanje.html" class="active">Preuzimanje</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="downloads-main">
+    <!-- Login -->
+    <section class="access-gate" id="accessGate">
+      <div class="access-card">
+        <p class="section-label">Preuzimanje fotografija</p>
+        <h1>Preuzimanje fotografija</h1>
+        <p class="access-desc">Unesite pristupni kod koji ste dobili od nas da biste videli i preuzeli vaše fotografije.</p>
+        <form id="accessForm" class="access-form">
+          <div class="form-group">
+            <label for="accessCode">Pristupni kod</label>
+            <input type="password" id="accessCode" placeholder="npr. marko2026" required autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn--full">Uđi</button>
+          <p class="access-error" id="accessError"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Album -->
+    <section class="album-view hidden" id="albumView">
+      <div class="container">
+        <div class="album-header">
+          <div>
+            <p class="section-label">Vaš album</p>
+            <h2 id="albumTitle">—</h2>
+            <p class="album-meta" id="albumMeta"></p>
+          </div>
+          <div class="album-actions">
+            <button class="btn" id="downloadAllBtn">Preuzmi sve</button>
+            <button class="btn btn--outline" id="logoutBtn">Odjavi se</button>
+          </div>
+        </div>
+        <div class="download-grid" id="downloadGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo logo--footer">
+        <img src="images/logo.png" alt="FotoStudio Iggy">
+      </a>
+      <p class="footer-copy">&copy; 2026 FotoStudio Iggy. Sva prava zadržana.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="js/downloads-data.js"></script>
+  <script src="js/downloads.js"></script>
+</body>
+</html>
